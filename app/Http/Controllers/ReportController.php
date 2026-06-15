@@ -4115,7 +4115,7 @@ public function einvoice(Request $request)
 // ═══════════════════════════════════════════════════════════════════════════
 // JSON EXPORT — NIC e-Invoice portal format (Version 1.1)
 // ═══════════════════════════════════════════════════════════════════════════
- 
+//  jjjj
 private function exportEInvoiceJson($sales, $from, $to)
 {
     // ── Seller details — edit these to match your company ─────────────────
